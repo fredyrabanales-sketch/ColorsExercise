@@ -1,0 +1,82 @@
+/* 1. Color Name */
+h1 {
+    color: rgb(19, 19, 181);
+}
+
+/* 2. Hexadecimal */
+h2 {
+    color: #40ff00;
+}
+
+/* 3. Hexadecimal Shorthand */
+h3 {
+    color: rgb(147, 89, 13);
+}
+
+/* 4. Hexadecimal with Transparency */
+h4 {
+    color: #d95c5c;
+}
+
+/* 5. Hexadecimal with Transparency Shorthand */
+h5 {
+    color: rgb(119, 116, 115);
+}
+
+/* 6. RGB */
+h6 {
+    color: rgb(198, 113, 33);
+}
+
+/* 7. RGBA */
+p {
+    color: rgba(255, 0, 0, 0.7);
+}
+
+
+
+
+/* styles.css file */
+h1 {
+  background-color: Red; /* Using a color name */
+}
+/* styles.css file */
+h2 {
+  background-color: orange; /* Using a color name */
+}
+/* styles.css file */
+h3 {
+  background-color: yellow; /* Using a color name */
+}
+/* styles.css file */
+h4 {
+  background-color: green; /* Using a color name */
+}
+/* styles.css file */
+h5 {
+  background-color: blue; /* Using a color name */
+}
+/* styles.css file */
+h6 {
+  background-color: purple; /* Using a color name */
+}
+/* styles.css file */
+p {
+  background-color: hotpink; /* Using a color name */
+}
+
+/* Style for ONLY the first list item */
+.one  {
+    color: hotpink;
+}
+
+/* Style for ONLY the third list item background */
+#last-item {
+    background-color: peachpuff;
+}
+
+/* Style for first and third list items using one class selector */
+.special-border {
+    border: 5px solid green;
+}
+
